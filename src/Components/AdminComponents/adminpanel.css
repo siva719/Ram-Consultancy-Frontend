@@ -1,0 +1,167 @@
+/* MAIN CONTAINER */
+.admin-panel {
+  width: 95%;
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+}
+
+/* TABS */
+.tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.tabs button {
+  padding: 12px 18px;
+  border: none;
+  background: #f1f1f1;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 15px;
+  flex: 1;
+}
+
+.tabs button.active {
+  background: #007bff;
+  color: white;
+  font-weight: bold;
+}
+
+/* CARD CONTAINER */
+.card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* REVIEW CARD */
+.review-details h3 {
+  color: #54e4e1;
+}
+
+.review-details p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+/* CONTACT QUERY CARD */
+.query-card h3 {
+  margin-bottom: 5px;
+  color: #1a73e8;
+}
+
+.query-card p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.query-card .message {
+  margin-top: 10px;
+  font-style: italic;
+  color: #444;
+  background: #fafafa;
+  padding: 10px;
+  border-radius: 6px;
+  border-left: 3px solid #1a73e8;
+}
+
+/* BUTTONS */
+.approve-btn, .delete-btn {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  margin-right: 10px;
+  margin-top: 10px;
+}
+
+.approve-btn {
+  background: #28a745;
+}
+
+.delete-btn {
+  background: #dc3545;
+}
+
+/* PAGINATION */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.pagination button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .tabs button {
+    width: 100%;
+  }
+
+  .card {
+    padding: 14px;
+  }
+
+  .pagination button {
+    padding: 6px 10px;
+  }
+}
+
+
+.logout-btn {
+  background: #d9534f;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-left: auto;
+  display: block;
+  margin-top: 15px;
+  margin-right: 20px;
+  margin-bottom: 5px;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #c9302c;
+  transform: translateY(-2px);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .logout-btn {
+    padding: 8px 14px;
+    font-size: 14px;
+    margin-right: 10px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    margin-bottom: 5px;
+
+  }
+}
+
+@media (max-width: 450px) {
+  .logout-btn {
+    padding: 7px 12px;
+    font-size: 13px;
+    margin-right: 8px;
+    margin-top: 8px;
+    margin-bottom: 5px;
+  }
+}

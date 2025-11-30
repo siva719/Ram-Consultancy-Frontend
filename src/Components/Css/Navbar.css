@@ -1,0 +1,184 @@
+/* ===== NAVBAR ===== */
+
+.navbar {
+  width: 100%;
+  height: 80px;
+  background: #2c274c;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+/* LOGO AREA */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+
+.logo span {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* NAV LINKS */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.nav-links li a {
+  text-decoration: none; /* remove underline */
+  color: white;          /* default color */
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #ffd700;        /* yellow on hover */
+}
+
+.nav-links li {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* CONTACT BUTTON */
+.contact-btn a {
+  background: white;
+  color: #2c274c !important;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.contact-btn a:hover {
+  background: #ffd700;
+  color: #2c274c;
+
+}
+
+/* HAMBURGER ICON (Hidden on Desktop) */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger div {
+  width: 28px;
+  height: 3px;
+  background: white;
+  border-radius: 5px;
+}
+
+/* MOBILE MENU */
+.mobile-menu {
+  position: absolute;
+  top: 80px;
+  right: 0;
+  width: 80%;
+  max-width: 250px;
+  background: #2c274c;
+  padding: 20px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  display: none; /* default hidden */
+}
+
+.mobile-menu li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.mobile-menu li a:hover {
+  color: #ffd700;
+}
+
+/* RESPONSIVE MOBILE */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .mobile-menu {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0 15px;
+    height: 70px;
+  }
+
+  .logo img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .logo span {
+    font-size: 18px;
+  }
+
+  .mobile-menu {
+    width: 90%;
+    padding: 15px;
+    top: 70px;
+  }
+
+  .mobile-menu li a {
+    font-size: 14px;
+  }
+}
+
+/* Admin Panel Button in Navbar */
+.admin-link a {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #db86e5;       /* Bright orange */
+  color: #fff;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.admin-link a:hover {
+  background: #c75ce4;       /* Slightly darker on hover */
+}
+
+/* Mobile menu */
+.mobile-menu .admin-link a {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin: 5px 0;
+}

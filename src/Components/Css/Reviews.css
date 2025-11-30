@@ -1,0 +1,138 @@
+/* Main container */
+.reviews-page {
+  background: linear-gradient(135deg, #9face6, #74ebd5);
+  padding: 45px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Title */
+.reviews-title {
+  font-size: 30px;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 25px;
+  text-align: center;
+}
+.reviews-title span {
+  color: #ffea00;
+}
+
+/* Grid */
+.reviews-container {
+  display: grid;
+  width: 100%;
+  max-width: 1100px;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  padding-bottom: 30px;
+}
+
+/* Review card */
+.review-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.16);
+  transition: 0.35s ease;
+  animation: fade 0.5s;
+}
+.review-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Header */
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.reviewer-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+}
+
+/* Stars */
+.review-stars {
+  font-size: 20px;
+  color: #ffcc00;
+  letter-spacing: 2px;
+  user-select: none;
+}
+
+/* Comment */
+.review-comment {
+  margin-top: 12px;
+  font-size: 15px;
+  color: #444;
+  line-height: 1.55;
+  font-style: italic;
+}
+
+/* Date */
+.review-date {
+  font-size: 13px;
+  color: #666;
+  margin-top: 12px;
+  text-align: right;
+  font-weight: 500;
+}
+
+/* Loading or no reviews */
+.loading-text,
+.no-reviews {
+  text-align: center;
+  color: white;
+  font-size: 18px;
+  padding: 26px;
+  font-weight: 500;
+}
+
+/* Animation */
+@keyframes fade {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+/* Tablet */
+@media (max-width: 820px) {
+  .reviews-title {
+    font-size: 26px;
+  }
+  .reviews-container {
+    gap: 18px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .reviews-title {
+    font-size: 23px;
+  }
+
+  .review-card {
+    padding: 16px;
+  }
+
+  .reviewer-name {
+    font-size: 16px;
+  }
+
+  .review-stars {
+    font-size: 18px;
+  }
+
+  .review-comment {
+    font-size: 14px;
+  }
+
+  .review-date {
+    font-size: 12.5px;
+  }
+}

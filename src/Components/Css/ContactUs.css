@@ -1,0 +1,120 @@
+/* Container */
+.contact-container {
+  padding: 70px 20px;
+  background: linear-gradient(135deg, #e8f0ff, #fff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Heading */
+.contact-title {
+  font-size: 34px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.contact-title span {
+  color: #0063ff;
+}
+
+/* Subtitle */
+.contact-subtitle {
+  font-size: 15px;
+  color: #444;
+  margin-bottom: 30px;
+  text-align: center;
+  max-width: 450px;
+}
+
+/* Form */
+.contact-form {
+  width: 100%;
+  max-width: 480px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 50, 150, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Inputs */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1.6px solid #c4cedf;
+  font-size: 15px;
+  outline: none;
+  transition: 0.25s;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #0063ff;
+  box-shadow: 0 0 6px rgba(0, 99, 255, 0.35);
+}
+
+/* Button */
+.submit-btn {
+  background: linear-gradient(90deg, #0051d4, #0079ff);
+  color: white;
+  border: none;
+  padding: 14px;
+  font-size: 17px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease-in-out;
+}
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 99, 255, 0.3);
+}
+
+/* Thank-you box */
+.thankyou-box {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 120, 220, 0.18);
+  text-align: center;
+  animation: fadeIn 0.3s ease-in-out;
+}
+.thankyou-box h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #0063ff;
+  margin-bottom: 8px;
+}
+.thankyou-box p {
+  font-size: 15px;
+  color: #333;
+}
+
+/* Glow animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 🔥 Mobile responsive */
+@media (max-width: 480px) {
+  .contact-title {
+    font-size: 28px;
+  }
+  .contact-subtitle {
+    font-size: 14px;
+  }
+  .contact-form {
+    padding: 20px;
+  }
+  .submit-btn {
+    font-size: 16px;
+    padding: 13px;
+  }
+}

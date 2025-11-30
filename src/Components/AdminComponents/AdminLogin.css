@@ -1,0 +1,157 @@
+/* ------------------------------
+   Admin Login Container
+------------------------------ */
+.admin-login-container {
+  width: 95%;
+  max-width: 380px;
+  margin: 80px auto;
+  padding: 35px 30px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.admin-login-container h2 {
+  color: #111;
+  font-size: 26px;
+  margin-bottom: 22px;
+  font-weight: 600;
+}
+
+/* ------------------------------
+   Error Message
+------------------------------ */
+.error {
+  color: #b30000;
+  background: #ffe6e6;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  border-left: 4px solid #ff4d4f;
+}
+
+/* ------------------------------
+   Form + Inputs
+------------------------------ */
+.admin-login-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.admin-login-container input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: 0.3s ease;
+  background: #fafafa;
+}
+
+.admin-login-container input:focus {
+  border-color: #007bff;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.25);
+  outline: none;
+}
+
+/* ------------------------------
+   Password Wrapper + Eye Icon
+------------------------------ */
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper input {
+  padding-right: 45px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 20px;
+  cursor: pointer;
+  color: #555;
+  transition: 0.2s ease;
+}
+
+.password-toggle:hover {
+  color: #000;
+}
+
+/* ------------------------------
+   Login Button
+------------------------------ */
+.admin-login-container button {
+  padding: 14px;
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.admin-login-container button:hover {
+  background: linear-gradient(135deg, #0056b3, #003f7f);
+}
+
+/* ------------------------------
+   Mobile Responsive
+------------------------------ */
+@media (max-width: 450px) {
+  .admin-login-container {
+    margin: 40px auto;
+    padding: 28px 22px;
+    width: 92%;
+  }
+
+  .admin-login-container h2 {
+    font-size: 22px;
+  }
+
+  .admin-login-container input {
+    font-size: 15px;
+    padding: 12px 14px;
+  }
+
+  .password-toggle {
+    font-size: 18px;
+  }
+
+  .admin-login-container button {
+    font-size: 16px;
+    padding: 12px;
+  }
+}
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-wrapper input {
+  flex: 1;
+  padding-right: 40px; /* space for the icon */
+}
+
+.password-toggle {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  color: #555;
+  font-size: 18px;
+}
